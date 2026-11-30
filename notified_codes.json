@@ -189,7 +189,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "genshin:event:464": {
@@ -669,7 +669,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
@@ -989,7 +989,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
