@@ -670,7 +670,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "hsr:challenge:3022": {
@@ -731,7 +731,7 @@
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
