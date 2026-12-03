@@ -27,7 +27,8 @@
     "hsr_endgame_2026_11_phase1",
     "genshin_ARCHONSANSWERS",
     "genshin_POYMANSXF877",
-    "genshin_AZHGG7H2ZQZS"
+    "genshin_AZHGG7H2ZQZS",
+    "hsr_7B4VU9SSYEVT"
   ],
   "items": {
     "genshin:event:466": {
@@ -798,7 +799,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "hsr:banner:105": {
@@ -859,7 +860,7 @@
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
@@ -894,7 +895,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "hsr:banner:106": {
@@ -955,7 +956,7 @@
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
@@ -1167,7 +1168,7 @@
     },
     "hsr": {
       "id": "1571411287370633232",
-      "signature": "f7c762df2638d6a0466b3ac3664d92b6de90940577664a4e96606a3ca6e5160f"
+      "signature": "69feed6e1d81fa5352271452511b9a7a6057b6a224eba1e6364ddf2541624888"
     }
   },
   "news_seen": [
