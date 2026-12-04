@@ -28,7 +28,11 @@
     "genshin_ARCHONSANSWERS",
     "genshin_POYMANSXF877",
     "genshin_AZHGG7H2ZQZS",
-    "hsr_7B4VU9SSYEVT"
+    "hsr_7B4VU9SSYEVT",
+    "genshin_CRYOARCHONAFS",
+    "genshin_THEHEADMAID",
+    "genshin_BDDXLL2RKD9S",
+    "genshin_THEWORLDSHELOVES"
   ],
   "items": {
     "genshin:event:466": {
@@ -1231,7 +1235,10 @@
     "hsr:events:b45a431e31ec55763767",
     "hsr:notices:90fac3010751bdad0b14",
     "genshin:events:0b158b9411caadc15bf6",
-    "hsr:notices:b579627005e390e7acac"
+    "hsr:notices:b579627005e390e7acac",
+    "genshin:events:9f0f56ccaebf071ead7e",
+    "genshin:events:481ff92c7d9929f064af",
+    "genshin:events:b238a331a6e4fb3c10fe"
   ],
   "news_initialized": {
     "genshin:events": true,
