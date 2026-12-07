@@ -162,7 +162,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "genshin:event:467": {
@@ -199,16 +199,17 @@
       }
     },
     "genshin:event:464": {
-      "signature": "66a227defb2faa4f93251e83c64bd2ee0e6539392dab8d14833a84122bb34d8e",
+      "signature": "c40d8012ec68f9549919f7f5ac81dd93b784354fd62c087b2c14f8c9c5266f59",
       "data": {
         "key": "genshin:event:464",
         "game": "genshin",
         "kind": "event",
+        "source_id": 464,
         "event_subtype": "double_reward",
         "name": "地脈の奔流",
         "description": "",
-        "start": null,
-        "end": null,
+        "start": 1796587200,
+        "end": 1797191999,
         "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/c/cc/Ley_Line_Overflow.png/revision/latest?cb=20220703201328",
         "url": "https://gamewith.jp/genshin/article/show/232506",
         "version": null,
@@ -220,11 +221,11 @@
         "light_cones": "",
         "light_cones_image_url": null,
         "rewards": "",
-        "signature": "66a227defb2faa4f93251e83c64bd2ee0e6539392dab8d14833a84122bb34d8e"
+        "signature": "c40d8012ec68f9549919f7f5ac81dd93b784354fd62c087b2c14f8c9c5266f59"
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
@@ -260,7 +261,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "hsr:event:293": {
@@ -515,7 +516,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
