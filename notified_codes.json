@@ -34,7 +34,12 @@
     "genshin_BDDXLL2RKD9S",
     "genshin_THEWORLDSHELOVES",
     "genshin_ANASTASYA",
-    "genshin_GS73XIABBB"
+    "genshin_GS73XIABBB",
+    "hsr_REDVELVETFR1",
+    "hsr_2026HYFXOXO",
+    "hsr_HT4DV8SBYFTB",
+    "hsr_4A5DU8BBHXT3",
+    "hsr_7SLDDQTSZESF"
   ],
   "items": {
     "genshin:event:466": {
@@ -547,7 +552,7 @@
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
@@ -1166,6 +1171,204 @@
         "3h": false,
         "ended": false
       }
+    },
+    "hsr:banner:108": {
+      "signature": "66c2d792b37c4b22757160a65732ee300ba2e3077e103abb4e68b27ebb3d1e8d",
+      "data": {
+        "key": "hsr:banner:108",
+        "game": "hsr",
+        "kind": "banner",
+        "source_id": 108,
+        "event_subtype": null,
+        "name": "キャラクター跳躍｜エレン",
+        "description": "",
+        "start": 1797991200,
+        "end": 1801425540,
+        "image_url": null,
+        "url": null,
+        "version": "4.8",
+        "type_name": null,
+        "characters": "エレン（★5）、アストラ・ヤオ（★5）、ナターシャ（★4）、ペラ（★4）、寒鴉（★4）",
+        "characters_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/c5b076a785620b7604fb3969d42006ab.png",
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "66c2d792b37c4b22757160a65732ee300ba2e3077e103abb4e68b27ebb3d1e8d"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:banner:107": {
+      "signature": "85b750348018c920ed23a3e50b737766221b714b0517039d3e0152751c04b5d1",
+      "data": {
+        "key": "hsr:banner:107",
+        "game": "hsr",
+        "kind": "banner",
+        "source_id": 107,
+        "event_subtype": null,
+        "name": "キャラクター跳躍｜ロビン・夏空の歌",
+        "description": "",
+        "start": 1797991200,
+        "end": 1799837940,
+        "image_url": null,
+        "url": null,
+        "version": "4.8",
+        "type_name": null,
+        "characters": "ロビン・夏空の歌（★5）、ナターシャ（★4）、ペラ（★4）、寒鴉（★4）",
+        "characters_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2b8497b39c8e5f0e5a8ee56b30edfd81.png",
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "85b750348018c920ed23a3e50b737766221b714b0517039d3e0152751c04b5d1"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:banner:111": {
+      "signature": "e696ec0c9371bc8396c7e5744e8ba41f16207d1904020d180078077d75dc7bd5",
+      "data": {
+        "key": "hsr:banner:111",
+        "game": "hsr",
+        "kind": "banner",
+        "source_id": 111,
+        "event_subtype": null,
+        "name": "キャラクター跳躍｜アベンチュリン・波と戯れる夏",
+        "description": "",
+        "start": 1799838000,
+        "end": 1801425540,
+        "image_url": null,
+        "url": null,
+        "version": "4.8",
+        "type_name": null,
+        "characters": "アベンチュリン・波と戯れる夏（★5）、ナターシャ（★4）、ペラ（★4）、寒鴉（★4）",
+        "characters_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cd588bbe08baca8b793787a36e76302e.png",
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "e696ec0c9371bc8396c7e5744e8ba41f16207d1904020d180078077d75dc7bd5"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:banner:110": {
+      "signature": "81adf188f5a7851af02ca263681472e3ca9bd194b1f063979b8aabfcd53bfeb9",
+      "data": {
+        "key": "hsr:banner:110",
+        "game": "hsr",
+        "kind": "banner",
+        "source_id": 110,
+        "event_subtype": null,
+        "name": "光円錐跳躍｜立ち上がり高らかな歌を",
+        "description": "",
+        "start": 1797991200,
+        "end": 1799837940,
+        "image_url": null,
+        "url": null,
+        "version": "4.8",
+        "type_name": null,
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "立ち上がり高らかな歌を（★5）、この世界に喧噪を（★4）、決意は汗のように輝く（★4）、二人だけのコンサート（★4）",
+        "light_cones_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ae41e7a2e0ed025a4f162c8da96c584.png",
+        "rewards": "",
+        "signature": "81adf188f5a7851af02ca263681472e3ca9bd194b1f063979b8aabfcd53bfeb9"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:banner:109": {
+      "signature": "8302e73cd5979d157b5150682e49fb5214309e7da23e5163e18760203efd096f",
+      "data": {
+        "key": "hsr:banner:109",
+        "game": "hsr",
+        "kind": "banner",
+        "source_id": 109,
+        "event_subtype": null,
+        "name": "光円錐跳躍｜雨の日はシフトに入れないで",
+        "description": "",
+        "start": 1797991200,
+        "end": 1801425540,
+        "image_url": null,
+        "url": null,
+        "version": "4.8",
+        "type_name": null,
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "雨の日はシフトに入れないで（★5）、彼女のように耀いて（★5）、この世界に喧噪を（★4）、決意は汗のように輝く（★4）、二人だけのコンサート（★4）",
+        "light_cones_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/0b2e08f6e3d8c55ac69becd6679c21be.png",
+        "rewards": "",
+        "signature": "8302e73cd5979d157b5150682e49fb5214309e7da23e5163e18760203efd096f"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:banner:112": {
+      "signature": "05a3af742a9192405f1c4e27c72b8a8dbd6e00a5e3632c9cd7a649f64aa369fb",
+      "data": {
+        "key": "hsr:banner:112",
+        "game": "hsr",
+        "kind": "banner",
+        "source_id": 112,
+        "event_subtype": null,
+        "name": "光円錐跳躍｜波しぶきが躍る夏へ",
+        "description": "",
+        "start": 1799838000,
+        "end": 1801425540,
+        "image_url": null,
+        "url": null,
+        "version": "4.8",
+        "type_name": null,
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "波しぶきが躍る夏へ（★5）、この世界に喧噪を（★4）、決意は汗のように輝く（★4）、二人だけのコンサート（★4）",
+        "light_cones_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c7785430549efc872c80eaf92c36b674.png",
+        "rewards": "",
+        "signature": "05a3af742a9192405f1c4e27c72b8a8dbd6e00a5e3632c9cd7a649f64aa369fb"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
     }
   },
   "banner_messages": {
@@ -1242,7 +1445,9 @@
     "genshin:events:9f0f56ccaebf071ead7e",
     "genshin:events:481ff92c7d9929f064af",
     "genshin:events:b238a331a6e4fb3c10fe",
-    "hsr:notices:a0fd906b080e0c5050cf"
+    "hsr:notices:a0fd906b080e0c5050cf",
+    "hsr:events:746c70ae4368f10ecd64",
+    "hsr:notices:a190484ff100a68d16b7"
   ],
   "news_initialized": {
     "genshin:events": true,
