@@ -1037,7 +1037,7 @@
         "started": true,
         "24h": true,
         "3h": false,
-        "ended": false
+        "ended": true
       }
     },
     "genshin:banner:243": {
@@ -1070,7 +1070,7 @@
         "started": true,
         "24h": true,
         "3h": false,
-        "ended": false
+        "ended": true
       }
     },
     "genshin:banner:244": {
@@ -1103,7 +1103,7 @@
         "started": true,
         "24h": true,
         "3h": false,
-        "ended": false
+        "ended": true
       }
     },
     "genshin:banner:245": {
@@ -1136,7 +1136,7 @@
         "started": true,
         "24h": true,
         "3h": false,
-        "ended": false
+        "ended": true
       }
     },
     "genshin:challenge:75ede280a324a38d": {
