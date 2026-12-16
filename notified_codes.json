@@ -41,7 +41,8 @@
     "hsr_4A5DU8BBHXT3",
     "hsr_7SLDDQTSZESF",
     "genshin_TSARITSASCALLTOARMS",
-    "genshin_AMONGSNEZHNAYA"
+    "genshin_AMONGSNEZHNAYA",
+    "genshin_ULBBS93Q1I7R"
   ],
   "items": {
     "genshin:event:465": {
@@ -1308,7 +1309,7 @@
       }
     },
     "genshin:event:475": {
-      "signature": "4495151226c9f8ef6e97d5c0b4ff6913194280349f47dc5c85a260d4a952fe05",
+      "signature": "89ea873c5df816cabaeb0f9c5f5eb919b9ec08aad03c7314ca79c622eb81778c",
       "data": {
         "key": "genshin:event:475",
         "game": "genshin",
@@ -1440,7 +1441,7 @@
       }
     },
     "genshin:banner:246": {
-      "signature": "098c73932d4ac41265219217259046b3f6bab7982d89af8af1fcd02a995402a4",
+      "signature": "0136527fcc6444b088ca1e56ecaa4be132b8a4d27704a0367c76e6246ac99269",
       "data": {
         "key": "genshin:banner:246",
         "game": "genshin",
@@ -1473,7 +1474,7 @@
       }
     },
     "genshin:banner:247": {
-      "signature": "b60b118bf234d68ec6294ea732e9f15f697248cb63e206720623e9bff200dc12",
+      "signature": "a023fc1f66f1a07337d53a78ccf4efd54aa02bc580a158502c2f3db4bb24e91f",
       "data": {
         "key": "genshin:banner:247",
         "game": "genshin",
@@ -1506,7 +1507,7 @@
       }
     },
     "genshin:banner:248": {
-      "signature": "3a7e20941ad1c229b7f55fb10c374d795bda9c3d1dad1e5c25d4f14578b43905",
+      "signature": "76f12910352c9b3bd6ae8a88f21c3697b823bb4bac7b76ac6d85eee6c68ed100",
       "data": {
         "key": "genshin:banner:248",
         "game": "genshin",
@@ -1539,7 +1540,7 @@
       }
     },
     "genshin:challenge:31bc1847293dba45": {
-      "signature": "c0e69100306b948d1720e5640b0008e4fae7f4c015c8395b933bb17a619c89b8",
+      "signature": "c42f4c2d047ccab77bca0bdacda3a90cb578e04d2de480fad2b93b43ea4f0173",
       "data": {
         "key": "genshin:challenge:31bc1847293dba45",
         "game": "genshin",
@@ -1653,7 +1654,8 @@
     "genshin:events:0d4949ddb1079128e5c9",
     "genshin:events:ff169dd1acaff5f63602",
     "genshin:events:6a2a79204b50e7b5fd98",
-    "genshin:notices:c3b13df772729f821fe9"
+    "genshin:notices:c3b13df772729f821fe9",
+    "genshin:notices:b157e9218887585639de"
   ],
   "news_initialized": {
     "genshin:events": true,
