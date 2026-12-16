@@ -39,41 +39,11 @@
     "hsr_2026HYFXOXO",
     "hsr_HT4DV8SBYFTB",
     "hsr_4A5DU8BBHXT3",
-    "hsr_7SLDDQTSZESF"
+    "hsr_7SLDDQTSZESF",
+    "genshin_TSARITSASCALLTOARMS",
+    "genshin_AMONGSNEZHNAYA"
   ],
   "items": {
-    "genshin:event:466": {
-      "signature": "4495151226c9f8ef6e97d5c0b4ff6913194280349f47dc5c85a260d4a952fe05",
-      "data": {
-        "key": "genshin:event:466",
-        "game": "genshin",
-        "kind": "event",
-        "event_subtype": null,
-        "name": "幽境の激戦",
-        "description": "璃月の地中の塩付近で、再び謎の地脈の乱れが確認された。この異変を鎮めるには、何が起こるか予測もつかない秘境へと足を踏み入れ、待ち受ける強敵を倒さなければならないようだ。上手くいけば、思いもよらない秘宝が手に入るかもしれない…",
-        "start": 1794362400,
-        "end": 1797278399,
-        "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/4/41/Stygian_Onslaught.png/revision/latest?cb=20250623040614",
-        "url": "https://gamewith.jp/genshin/article/show/232506",
-        "version": null,
-        "type_name": "ActTypeHardChallenge",
-        "characters": "",
-        "characters_image_url": null,
-        "weapons": "",
-        "weapons_image_url": null,
-        "light_cones": "",
-        "light_cones_image_url": null,
-        "rewards": "聖啓の塵 ×3、幻形の煌めき・真化 ×1、幻形の煌めき ×1、大英雄の経験 ×0、モラ ×0",
-        "signature": "4495151226c9f8ef6e97d5c0b4ff6913194280349f47dc5c85a260d4a952fe05"
-      },
-      "notifications": {
-        "announced": true,
-        "started": true,
-        "24h": true,
-        "3h": false,
-        "ended": true
-      }
-    },
     "genshin:event:465": {
       "signature": "0e5ba3e8051e8903b53540296ab3c37bfe462b04bdb7a6a915035df70640d0fa",
       "data": {
@@ -103,7 +73,7 @@
         "started": true,
         "24h": true,
         "3h": false,
-        "ended": false
+        "ended": true
       }
     },
     "genshin:event:470": {
@@ -135,7 +105,7 @@
         "started": true,
         "24h": true,
         "3h": false,
-        "ended": false
+        "ended": true
       }
     },
     "genshin:event:468": {
@@ -974,138 +944,6 @@
         "ended": false
       }
     },
-    "genshin:challenge:451b1df87b3953d4": {
-      "signature": "c0e69100306b948d1720e5640b0008e4fae7f4c015c8395b933bb17a619c89b8",
-      "data": {
-        "key": "genshin:challenge:451b1df87b3953d4",
-        "game": "genshin",
-        "kind": "challenge",
-        "source_id": 0,
-        "event_subtype": null,
-        "name": "淵月螺旋",
-        "description": "",
-        "start": 1794772800,
-        "end": 1797364799,
-        "image_url": null,
-        "url": null,
-        "version": null,
-        "type_name": "ActTypeTower",
-        "characters": "",
-        "characters_image_url": null,
-        "weapons": "",
-        "weapons_image_url": null,
-        "light_cones": "",
-        "light_cones_image_url": null,
-        "rewards": "深秘の聖遺物箱・一等 ×4、大英雄の経験 ×24、深秘の聖遺物箱・二等 ×8、冒険家の経験 ×42、仕上げ用魔鉱 ×72、モラ ×585000",
-        "signature": "c0e69100306b948d1720e5640b0008e4fae7f4c015c8395b933bb17a619c89b8"
-      },
-      "notifications": {
-        "announced": true,
-        "started": true,
-        "24h": true,
-        "3h": true,
-        "ended": false
-      }
-    },
-    "genshin:banner:242": {
-      "signature": "098c73932d4ac41265219217259046b3f6bab7982d89af8af1fcd02a995402a4",
-      "data": {
-        "key": "genshin:banner:242",
-        "game": "genshin",
-        "kind": "banner",
-        "source_id": 242,
-        "event_subtype": null,
-        "name": "キャラクター祈願",
-        "description": "",
-        "start": 1795514400,
-        "end": 1797317999,
-        "image_url": null,
-        "url": null,
-        "version": "7.2",
-        "type_name": null,
-        "characters": "兹白（★5）、イルーガ（★4）、アイノ（★4）、凝光（★4）",
-        "characters_image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/b7ea76f3f77eec4997dad6576c183939.png",
-        "weapons": "",
-        "weapons_image_url": null,
-        "light_cones": "",
-        "light_cones_image_url": null,
-        "rewards": "",
-        "signature": "098c73932d4ac41265219217259046b3f6bab7982d89af8af1fcd02a995402a4"
-      },
-      "notifications": {
-        "announced": true,
-        "started": true,
-        "24h": true,
-        "3h": false,
-        "ended": true
-      }
-    },
-    "genshin:banner:243": {
-      "signature": "b60b118bf234d68ec6294ea732e9f15f697248cb63e206720623e9bff200dc12",
-      "data": {
-        "key": "genshin:banner:243",
-        "game": "genshin",
-        "kind": "banner",
-        "source_id": 243,
-        "event_subtype": null,
-        "name": "キャラクター祈願2",
-        "description": "",
-        "start": 1795514400,
-        "end": 1797317999,
-        "image_url": null,
-        "url": null,
-        "version": "7.2",
-        "type_name": null,
-        "characters": "リンネア（★5）、イルーガ（★4）、アイノ（★4）、凝光（★4）",
-        "characters_image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/69d58c7d/d1c44e49e1fcfdf9474ba6c2d2c9369d.png",
-        "weapons": "",
-        "weapons_image_url": null,
-        "light_cones": "",
-        "light_cones_image_url": null,
-        "rewards": "",
-        "signature": "b60b118bf234d68ec6294ea732e9f15f697248cb63e206720623e9bff200dc12"
-      },
-      "notifications": {
-        "announced": true,
-        "started": true,
-        "24h": true,
-        "3h": false,
-        "ended": true
-      }
-    },
-    "genshin:banner:244": {
-      "signature": "3a7e20941ad1c229b7f55fb10c374d795bda9c3d1dad1e5c25d4f14578b43905",
-      "data": {
-        "key": "genshin:banner:244",
-        "game": "genshin",
-        "kind": "banner",
-        "source_id": 244,
-        "event_subtype": null,
-        "name": "武器祈願",
-        "description": "",
-        "start": 1795514400,
-        "end": 1797317999,
-        "image_url": null,
-        "url": null,
-        "version": "7.2",
-        "type_name": null,
-        "characters": "",
-        "characters_image_url": null,
-        "weapons": "三日月の含光（★5）、霜契の金枝（★5）、携帯型チェーンソー（★4）、レンジゲージ（★4）、祭礼の剣（★4）、西風長槍（★4）、昭心（★4）",
-        "weapons_image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/fa2ac4d5a0238fb674c44670652fc284.png",
-        "light_cones": "",
-        "light_cones_image_url": null,
-        "rewards": "",
-        "signature": "3a7e20941ad1c229b7f55fb10c374d795bda9c3d1dad1e5c25d4f14578b43905"
-      },
-      "notifications": {
-        "announced": true,
-        "started": true,
-        "24h": true,
-        "3h": false,
-        "ended": true
-      }
-    },
     "genshin:banner:245": {
       "signature": "6a41e08467d3878e710e1e49b199df976032c2a70628dd57d03b8c672bee1afe",
       "data": {
@@ -1369,12 +1207,375 @@
         "3h": false,
         "ended": false
       }
+    },
+    "genshin:event:479": {
+      "signature": "70226b79db6b5c003f6f25052bc6d3672fa0a01b0b82ac7d6feea8a0b8b2f52d",
+      "data": {
+        "key": "genshin:event:479",
+        "game": "genshin",
+        "kind": "event",
+        "source_id": 479,
+        "event_subtype": null,
+        "name": "鋳境の研鑽·巧妙なる思考の戦い",
+        "description": "",
+        "start": 1797375600,
+        "end": 1801004400,
+        "image_url": null,
+        "url": "https://gamewith.jp/genshin/article/show/232506",
+        "version": null,
+        "type_name": "ActTypeOther",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "70226b79db6b5c003f6f25052bc6d3672fa0a01b0b82ac7d6feea8a0b8b2f52d"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "genshin:event:476": {
+      "signature": "c86c3fa1d6e9a75c49c20118b12c53e2180b1510fde72208f58a89860166a4a3",
+      "data": {
+        "key": "genshin:event:476",
+        "game": "genshin",
+        "kind": "event",
+        "source_id": 476,
+        "event_subtype": null,
+        "name": "タクティカルボード・洞察研究",
+        "description": "常識を超え続ける敵に上手く立ち向かえるよう、第一近衛擲弾兵団はグルポフで戦士たちを鍛え抜くための戦術研究活動を実施しているようだ…",
+        "start": null,
+        "end": null,
+        "image_url": null,
+        "url": "https://gamewith.jp/genshin/article/show/232506",
+        "version": null,
+        "type_name": "ActTypeOther",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "c86c3fa1d6e9a75c49c20118b12c53e2180b1510fde72208f58a89860166a4a3"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "genshin:event:474": {
+      "signature": "81fbda8a58c477cd9975f91a12e59fd89a63bc44cd31fc6b8157c1fa0b09e30e",
+      "data": {
+        "key": "genshin:event:474",
+        "game": "genshin",
+        "kind": "event",
+        "source_id": 474,
+        "event_subtype": null,
+        "name": "風の歌と花の名",
+        "description": "…「聖土化」の戦いも一段落し、誰もが安心してゆっくり休めると思っていたその時…一通の手紙が、再び日常の平穏を打ち破った！",
+        "start": null,
+        "end": null,
+        "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest?cb=20261204135518",
+        "url": "https://gamewith.jp/genshin/article/show/232506",
+        "version": null,
+        "type_name": "ActTypeOther",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "81fbda8a58c477cd9975f91a12e59fd89a63bc44cd31fc6b8157c1fa0b09e30e"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "genshin:event:475": {
+      "signature": "4495151226c9f8ef6e97d5c0b4ff6913194280349f47dc5c85a260d4a952fe05",
+      "data": {
+        "key": "genshin:event:475",
+        "game": "genshin",
+        "kind": "event",
+        "source_id": 475,
+        "event_subtype": null,
+        "name": "幽境の激戦",
+        "description": "璃月の地中の塩付近で、再び謎の地脈の乱れが確認された。この異変を鎮めるには、何が起こるか予測もつかない秘境へと足を踏み入れ、待ち受ける強敵を倒さなければならないようだ。上手くいけば、思いもよらない秘宝が手に入るかもしれない…",
+        "start": null,
+        "end": null,
+        "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/4/41/Stygian_Onslaught.png/revision/latest?cb=20250623040614",
+        "url": "https://gamewith.jp/genshin/article/show/232506",
+        "version": null,
+        "type_name": "ActTypeHardChallenge",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "89ea873c5df816cabaeb0f9c5f5eb919b9ec08aad03c7314ca79c622eb81778c"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": true,
+        "3h": false,
+        "ended": true
+      }
+    },
+    "genshin:event:477": {
+      "signature": "770cd6f5a7c857cece6968485dbab6f72a6b57ff725ae486a83ab715f3c37b1b",
+      "data": {
+        "key": "genshin:event:477",
+        "game": "genshin",
+        "kind": "event",
+        "source_id": 477,
+        "event_subtype": null,
+        "name": "相違探求の理",
+        "description": "フォンテーヌに戻ったところで、映影業界の友人たちに再会した。彼女たちは極めて実用性の高い、ある「画像認識」のロジックを研究しているらしい…",
+        "start": null,
+        "end": null,
+        "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/5/50/A_Study_in_Divergence.png/revision/latest?cb=20261204135521",
+        "url": "https://gamewith.jp/genshin/article/show/232506",
+        "version": null,
+        "type_name": "ActTypeOther",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "770cd6f5a7c857cece6968485dbab6f72a6b57ff725ae486a83ab715f3c37b1b"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "genshin:event:473": {
+      "signature": "9359cd3dcad45ab263832dea6d49c6f000c5f34ef85a6f2a73ffdafbc370fcc1",
+      "data": {
+        "key": "genshin:event:473",
+        "game": "genshin",
+        "kind": "event",
+        "source_id": 473,
+        "event_subtype": null,
+        "name": "祈聖の奔流",
+        "description": "",
+        "start": null,
+        "end": null,
+        "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/4/4e/Overflowing_Favor.png/revision/latest?cb=20250412222200",
+        "url": "https://gamewith.jp/genshin/article/show/232506",
+        "version": null,
+        "type_name": "ActTypeDouble",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "9359cd3dcad45ab263832dea6d49c6f000c5f34ef85a6f2a73ffdafbc370fcc1"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "genshin:event:478": {
+      "signature": "7f6fde0da6ce9a4c81899ea0172af23038e4564a154a9d89d213e90d6d3e5663",
+      "data": {
+        "key": "genshin:event:478",
+        "game": "genshin",
+        "kind": "event",
+        "source_id": 478,
+        "event_subtype": null,
+        "name": "熱闘モード：オートメーション対局",
+        "description": "キャッツテールで定期的に開催されるユニークな対戦では、特殊な「熱闘モード」ルールが採用される。\\n今回のルールは下記となっている。\\nモード専用のキャラカードを選んでチームを編成し、強化しよう。キャラカードは自動で戦ってくれる。",
+        "start": null,
+        "end": null,
+        "image_url": null,
+        "url": "https://gamewith.jp/genshin/article/show/232506",
+        "version": null,
+        "type_name": "ActTypeOther",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "7f6fde0da6ce9a4c81899ea0172af23038e4564a154a9d89d213e90d6d3e5663"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "genshin:banner:246": {
+      "signature": "098c73932d4ac41265219217259046b3f6bab7982d89af8af1fcd02a995402a4",
+      "data": {
+        "key": "genshin:banner:246",
+        "game": "genshin",
+        "kind": "banner",
+        "source_id": 246,
+        "event_subtype": null,
+        "name": "キャラクター祈願",
+        "description": "",
+        "start": 1797375600,
+        "end": 1799143140,
+        "image_url": null,
+        "url": null,
+        "version": "7.3",
+        "type_name": null,
+        "characters": "アナスターシャ（★5）、アリョーシャ（★4）、レイラ（★4）、スクロース（★4）",
+        "characters_image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/20546c8ac9640ef7a6028c7619670c73.png",
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "0136527fcc6444b088ca1e56ecaa4be132b8a4d27704a0367c76e6246ac99269"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": true,
+        "3h": false,
+        "ended": true
+      }
+    },
+    "genshin:banner:247": {
+      "signature": "b60b118bf234d68ec6294ea732e9f15f697248cb63e206720623e9bff200dc12",
+      "data": {
+        "key": "genshin:banner:247",
+        "game": "genshin",
+        "kind": "banner",
+        "source_id": 247,
+        "event_subtype": null,
+        "name": "キャラクター祈願2",
+        "description": "",
+        "start": 1797375600,
+        "end": 1799143140,
+        "image_url": null,
+        "url": null,
+        "version": "7.3",
+        "type_name": null,
+        "characters": "ダニカ（★5）、アリョーシャ（★4）、レイラ（★4）、スクロース（★4）",
+        "characters_image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/0f7dacc54bbdd8c7c7be3a81d383ef68.png",
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "a023fc1f66f1a07337d53a78ccf4efd54aa02bc580a158502c2f3db4bb24e91f"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": true,
+        "3h": false,
+        "ended": true
+      }
+    },
+    "genshin:banner:248": {
+      "signature": "3a7e20941ad1c229b7f55fb10c374d795bda9c3d1dad1e5c25d4f14578b43905",
+      "data": {
+        "key": "genshin:banner:248",
+        "game": "genshin",
+        "kind": "banner",
+        "source_id": 248,
+        "event_subtype": null,
+        "name": "武器祈願",
+        "description": "",
+        "start": 1797375600,
+        "end": 1799143140,
+        "image_url": null,
+        "url": null,
+        "version": "7.3",
+        "type_name": null,
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "白銀の夜明け（★5）、春の水（★5）、風に遊ぶ弦（★4）、匣中龍吟（★4）、雨裁（★4）、西風長槍（★4）、祭礼の断片（★4）",
+        "weapons_image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/16afe78e6c6c74126f27372003b575d5.png",
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "76f12910352c9b3bd6ae8a88f21c3697b823bb4bac7b76ac6d85eee6c68ed100"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": true,
+        "3h": false,
+        "ended": true
+      }
+    },
+    "genshin:challenge:31bc1847293dba45": {
+      "signature": "c0e69100306b948d1720e5640b0008e4fae7f4c015c8395b933bb17a619c89b8",
+      "data": {
+        "key": "genshin:challenge:31bc1847293dba45",
+        "game": "genshin",
+        "kind": "challenge",
+        "source_id": 0,
+        "event_subtype": null,
+        "name": "淵月螺旋",
+        "description": "",
+        "start": 1797364800,
+        "end": 1800043199,
+        "image_url": null,
+        "url": null,
+        "version": null,
+        "type_name": "ActTypeTower",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "深秘の聖遺物箱・一等 ×4、大英雄の経験 ×24、深秘の聖遺物箱・二等 ×8、冒険家の経験 ×42、仕上げ用魔鉱 ×72、モラ ×585000",
+        "signature": "c42f4c2d047ccab77bca0bdacda3a90cb578e04d2de480fad2b93b43ea4f0173"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": true,
+        "3h": true,
+        "ended": false
+      }
     }
   },
   "banner_messages": {
     "genshin": {
       "id": "1571399303929274422",
-      "signature": "21c832f3de62a97116813acd9fa76ce5aaf4a6e07f6bba90ba9d00cab9cc7938"
+      "signature": "5132e795ec15f780212d42d5014dccc3e1061b16022c6b123c8eb27cd2e0d5be"
     },
     "hsr": {
       "id": "1571411287370633232",
@@ -1448,7 +1649,11 @@
     "hsr:notices:a0fd906b080e0c5050cf",
     "hsr:events:746c70ae4368f10ecd64",
     "hsr:notices:a190484ff100a68d16b7",
-    "genshin:notices:e2c52416e86e97d12fad"
+    "genshin:notices:e2c52416e86e97d12fad",
+    "genshin:events:0d4949ddb1079128e5c9",
+    "genshin:events:ff169dd1acaff5f63602",
+    "genshin:events:6a2a79204b50e7b5fd98",
+    "genshin:notices:c3b13df772729f821fe9"
   ],
   "news_initialized": {
     "genshin:events": true,
