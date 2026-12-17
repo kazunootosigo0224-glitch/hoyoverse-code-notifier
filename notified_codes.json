@@ -1342,7 +1342,7 @@
       }
     },
     "genshin:event:477": {
-      "signature": "770cd6f5a7c857cece6968485dbab6f72a6b57ff725ae486a83ab715f3c37b1b",
+      "signature": "54ae964f9aaf4421c4717adf12805db73ce7fff970684c2b45939b1c57598576",
       "data": {
         "key": "genshin:event:477",
         "game": "genshin",
@@ -1353,7 +1353,7 @@
         "description": "フォンテーヌに戻ったところで、映影業界の友人たちに再会した。彼女たちは極めて実用性の高い、ある「画像認識」のロジックを研究しているらしい…",
         "start": null,
         "end": null,
-        "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/5/50/A_Study_in_Divergence.png/revision/latest?cb=20261204135521",
+        "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/5/50/A_Study_in_Divergence.png/revision/latest?cb=20261216075345",
         "url": "https://gamewith.jp/genshin/article/show/232506",
         "version": null,
         "type_name": "ActTypeOther",
@@ -1364,7 +1364,7 @@
         "light_cones": "",
         "light_cones_image_url": null,
         "rewards": "",
-        "signature": "770cd6f5a7c857cece6968485dbab6f72a6b57ff725ae486a83ab715f3c37b1b"
+        "signature": "54ae964f9aaf4421c4717adf12805db73ce7fff970684c2b45939b1c57598576"
       },
       "notifications": {
         "announced": true,
