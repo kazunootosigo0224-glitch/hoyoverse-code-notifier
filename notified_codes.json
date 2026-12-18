@@ -1655,7 +1655,8 @@
     "genshin:events:ff169dd1acaff5f63602",
     "genshin:events:6a2a79204b50e7b5fd98",
     "genshin:notices:c3b13df772729f821fe9",
-    "genshin:notices:b157e9218887585639de"
+    "genshin:notices:b157e9218887585639de",
+    "genshin:events:431665754cd5f204e394"
   ],
   "news_initialized": {
     "genshin:events": true,
