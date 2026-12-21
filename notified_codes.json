@@ -268,7 +268,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -300,7 +300,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -332,7 +332,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -364,7 +364,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -396,7 +396,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -428,7 +428,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -460,7 +460,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -524,7 +524,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -588,7 +588,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
