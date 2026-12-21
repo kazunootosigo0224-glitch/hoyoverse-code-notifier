@@ -812,7 +812,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -844,7 +844,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -908,7 +908,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -940,7 +940,7 @@
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": false,
+        "24h": true,
         "3h": false,
         "ended": false
       }
@@ -1580,7 +1580,7 @@
     },
     "hsr": {
       "id": "1571411287370633232",
-      "signature": "69feed6e1d81fa5352271452511b9a7a6057b6a224eba1e6364ddf2541624888"
+      "signature": "1f1f83e2de98cd284ad61b6416b03ef62d5a01b02d7e2340ce80cd2ff487b46f"
     }
   },
   "news_seen": [
@@ -1659,7 +1659,8 @@
     "genshin:events:431665754cd5f204e394",
     "hsr:notices:83ee09a9572ed3eab5ef",
     "hsr:notices:962486a18f98789b8e9f",
-    "hsr:notices:beedef9af8eee170f055"
+    "hsr:notices:beedef9af8eee170f055",
+    "genshin:notices:dcde75f130050e914741"
   ],
   "news_initialized": {
     "genshin:events": true,
