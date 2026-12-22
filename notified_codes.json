@@ -269,7 +269,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
@@ -301,7 +301,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
@@ -333,7 +333,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
@@ -365,7 +365,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
@@ -397,7 +397,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
@@ -429,7 +429,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
@@ -461,7 +461,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
@@ -525,7 +525,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
@@ -589,7 +589,7 @@
         "announced": true,
         "started": true,
         "24h": true,
-        "3h": false,
+        "3h": true,
         "ended": false
       }
     },
@@ -814,7 +814,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "hsr:banner:102": {
@@ -846,7 +846,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "hsr:banner:103": {
@@ -910,7 +910,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "hsr:banner:104": {
@@ -942,7 +942,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "genshin:banner:245": {
@@ -1580,7 +1580,7 @@
     },
     "hsr": {
       "id": "1571411287370633232",
-      "signature": "1f1f83e2de98cd284ad61b6416b03ef62d5a01b02d7e2340ce80cd2ff487b46f"
+      "signature": "ad37ede39f027398efdb5e2b4f90a5713c0e6519e5ad2eba9498e00942075b35"
     }
   },
   "news_seen": [
