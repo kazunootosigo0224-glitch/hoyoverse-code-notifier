@@ -465,38 +465,6 @@
         "ended": true
       }
     },
-    "hsr:event:290": {
-      "signature": "a3760e5089c0eafb5bd2bfd54780a94c8134bd2b72e4fbcdce57f1d005137132",
-      "data": {
-        "key": "hsr:event:290",
-        "game": "hsr",
-        "kind": "event",
-        "event_subtype": "double_reward",
-        "name": "次元界分裂",
-        "description": "イベント期間中、「模擬宇宙」または「階差宇宙」をクリアした際に獲得できる次元界オーナメントが2倍になります。",
-        "start": 1795402800,
-        "end": 1796612399,
-        "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Event_Planar_Fissure.png/revision/latest?cb=20260726044453",
-        "url": "https://gamewith.jp/houkaistarrail/article/show/396226",
-        "version": null,
-        "type_name": "ActivityTypeDouble",
-        "characters": "",
-        "characters_image_url": null,
-        "weapons": "",
-        "weapons_image_url": null,
-        "light_cones": "",
-        "light_cones_image_url": null,
-        "rewards": "",
-        "signature": "a3760e5089c0eafb5bd2bfd54780a94c8134bd2b72e4fbcdce57f1d005137132"
-      },
-      "notifications": {
-        "announced": true,
-        "started": true,
-        "24h": true,
-        "3h": true,
-        "ended": true
-      }
-    },
     "hsr:event:289": {
       "signature": "d1e41ddf915072b491b07ea1e6e103566ed5246256b872a20d74cad9cd39378f",
       "data": {
@@ -1012,7 +980,7 @@
       }
     },
     "hsr:banner:108": {
-      "signature": "66c2d792b37c4b22757160a65732ee300ba2e3077e103abb4e68b27ebb3d1e8d",
+      "signature": "e780599fdeed83f58f36b6cb54b79790a7d5df998720744ffbb950afff6c3067",
       "data": {
         "key": "hsr:banner:108",
         "game": "hsr",
@@ -1028,24 +996,24 @@
         "version": "4.8",
         "type_name": null,
         "characters": "エレン（★5）、アストラ・ヤオ（★5）、ナターシャ（★4）、ペラ（★4）、寒鴉（★4）",
-        "characters_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/c5b076a785620b7604fb3969d42006ab.png",
+        "characters_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e57eb21743fda51a86a4c91b3a6866d1.png",
         "weapons": "",
         "weapons_image_url": null,
         "light_cones": "",
         "light_cones_image_url": null,
         "rewards": "",
-        "signature": "66c2d792b37c4b22757160a65732ee300ba2e3077e103abb4e68b27ebb3d1e8d"
+        "signature": "e780599fdeed83f58f36b6cb54b79790a7d5df998720744ffbb950afff6c3067"
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
       }
     },
     "hsr:banner:107": {
-      "signature": "85b750348018c920ed23a3e50b737766221b714b0517039d3e0152751c04b5d1",
+      "signature": "5eecc5f7deea2b6ace066b328431edb5ceec99358f63476038e5ad064b05ee36",
       "data": {
         "key": "hsr:banner:107",
         "game": "hsr",
@@ -1061,24 +1029,24 @@
         "version": "4.8",
         "type_name": null,
         "characters": "ロビン・夏空の歌（★5）、ナターシャ（★4）、ペラ（★4）、寒鴉（★4）",
-        "characters_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2b8497b39c8e5f0e5a8ee56b30edfd81.png",
+        "characters_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2d13861c3cb9eb35d16fa3f0e5bb393c.png",
         "weapons": "",
         "weapons_image_url": null,
         "light_cones": "",
         "light_cones_image_url": null,
         "rewards": "",
-        "signature": "85b750348018c920ed23a3e50b737766221b714b0517039d3e0152751c04b5d1"
+        "signature": "5eecc5f7deea2b6ace066b328431edb5ceec99358f63476038e5ad064b05ee36"
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
       }
     },
     "hsr:banner:111": {
-      "signature": "e696ec0c9371bc8396c7e5744e8ba41f16207d1904020d180078077d75dc7bd5",
+      "signature": "2890052fbbcb01bac2bad8c33b2038e21c009a395fcad47707d26382ba0c8148",
       "data": {
         "key": "hsr:banner:111",
         "game": "hsr",
@@ -1094,13 +1062,13 @@
         "version": "4.8",
         "type_name": null,
         "characters": "アベンチュリン・波と戯れる夏（★5）、ナターシャ（★4）、ペラ（★4）、寒鴉（★4）",
-        "characters_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cd588bbe08baca8b793787a36e76302e.png",
+        "characters_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e00cd9e8aca798745e6d4bb94cbb8297.png",
         "weapons": "",
         "weapons_image_url": null,
         "light_cones": "",
         "light_cones_image_url": null,
         "rewards": "",
-        "signature": "e696ec0c9371bc8396c7e5744e8ba41f16207d1904020d180078077d75dc7bd5"
+        "signature": "2890052fbbcb01bac2bad8c33b2038e21c009a395fcad47707d26382ba0c8148"
       },
       "notifications": {
         "announced": true,
@@ -1111,7 +1079,7 @@
       }
     },
     "hsr:banner:110": {
-      "signature": "81adf188f5a7851af02ca263681472e3ca9bd194b1f063979b8aabfcd53bfeb9",
+      "signature": "a9c6b1bdc429928361e4ffa7a47e021c65ab70fa8f73183bbd907fe6a0c60231",
       "data": {
         "key": "hsr:banner:110",
         "game": "hsr",
@@ -1131,20 +1099,20 @@
         "weapons": "",
         "weapons_image_url": null,
         "light_cones": "立ち上がり高らかな歌を（★5）、この世界に喧噪を（★4）、決意は汗のように輝く（★4）、二人だけのコンサート（★4）",
-        "light_cones_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ae41e7a2e0ed025a4f162c8da96c584.png",
+        "light_cones_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/750bc27c14ddd0a43b1db985ec9ad8d8.png",
         "rewards": "",
-        "signature": "81adf188f5a7851af02ca263681472e3ca9bd194b1f063979b8aabfcd53bfeb9"
+        "signature": "a9c6b1bdc429928361e4ffa7a47e021c65ab70fa8f73183bbd907fe6a0c60231"
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
       }
     },
     "hsr:banner:109": {
-      "signature": "8302e73cd5979d157b5150682e49fb5214309e7da23e5163e18760203efd096f",
+      "signature": "8d4360954f750b7c61ba084ba34cc6d20a952931b8496375c05e63dc61bb9377",
       "data": {
         "key": "hsr:banner:109",
         "game": "hsr",
@@ -1164,20 +1132,20 @@
         "weapons": "",
         "weapons_image_url": null,
         "light_cones": "雨の日はシフトに入れないで（★5）、彼女のように耀いて（★5）、この世界に喧噪を（★4）、決意は汗のように輝く（★4）、二人だけのコンサート（★4）",
-        "light_cones_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/0b2e08f6e3d8c55ac69becd6679c21be.png",
+        "light_cones_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e6f8e378aed8e89fbb7cd88b395cbf49.png",
         "rewards": "",
-        "signature": "8302e73cd5979d157b5150682e49fb5214309e7da23e5163e18760203efd096f"
+        "signature": "8d4360954f750b7c61ba084ba34cc6d20a952931b8496375c05e63dc61bb9377"
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
       }
     },
     "hsr:banner:112": {
-      "signature": "05a3af742a9192405f1c4e27c72b8a8dbd6e00a5e3632c9cd7a649f64aa369fb",
+      "signature": "24c094f02f14ace40d5867187e17f32e9dbcb0c6e521b12b867a51c0dfe49696",
       "data": {
         "key": "hsr:banner:112",
         "game": "hsr",
@@ -1197,9 +1165,9 @@
         "weapons": "",
         "weapons_image_url": null,
         "light_cones": "波しぶきが躍る夏へ（★5）、この世界に喧噪を（★4）、決意は汗のように輝く（★4）、二人だけのコンサート（★4）",
-        "light_cones_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c7785430549efc872c80eaf92c36b674.png",
+        "light_cones_image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ab0fd20bad13f903793e84323a7da935.png",
         "rewards": "",
-        "signature": "05a3af742a9192405f1c4e27c72b8a8dbd6e00a5e3632c9cd7a649f64aa369fb"
+        "signature": "24c094f02f14ace40d5867187e17f32e9dbcb0c6e521b12b867a51c0dfe49696"
       },
       "notifications": {
         "announced": true,
@@ -1309,7 +1277,7 @@
       }
     },
     "genshin:event:475": {
-      "signature": "89ea873c5df816cabaeb0f9c5f5eb919b9ec08aad03c7314ca79c622eb81778c",
+      "signature": "d85a5c47da2f10565335b1aaf5cb9f68bf897f86ea3a45b346cd7a2edc9188b9",
       "data": {
         "key": "genshin:event:475",
         "game": "genshin",
@@ -1318,8 +1286,8 @@
         "event_subtype": null,
         "name": "幽境の激戦",
         "description": "璃月の地中の塩付近で、再び謎の地脈の乱れが確認された。この異変を鎮めるには、何が起こるか予測もつかない秘境へと足を踏み入れ、待ち受ける強敵を倒さなければならないようだ。上手くいけば、思いもよらない秘宝が手に入るかもしれない…",
-        "start": null,
-        "end": null,
+        "start": 1797991200,
+        "end": 1800907199,
         "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/4/41/Stygian_Onslaught.png/revision/latest?cb=20250623040614",
         "url": "https://gamewith.jp/genshin/article/show/232506",
         "version": null,
@@ -1330,15 +1298,15 @@
         "weapons_image_url": null,
         "light_cones": "",
         "light_cones_image_url": null,
-        "rewards": "",
-        "signature": "89ea873c5df816cabaeb0f9c5f5eb919b9ec08aad03c7314ca79c622eb81778c"
+        "rewards": "聖啓の塵 ×3、幻形の煌めき・真化 ×1、幻形の煌めき ×1、大英雄の経験 ×0、モラ ×0",
+        "signature": "d85a5c47da2f10565335b1aaf5cb9f68bf897f86ea3a45b346cd7a2edc9188b9"
       },
       "notifications": {
         "announced": true,
         "started": true,
-        "24h": true,
+        "24h": false,
         "3h": false,
-        "ended": true
+        "ended": false
       }
     },
     "genshin:event:477": {
@@ -1571,6 +1539,303 @@
         "3h": true,
         "ended": false
       }
+    },
+    "hsr:event:305": {
+      "signature": "c3aae6678028d18ae174ff2ad2aa8e57eebf7ac74124d2d3eec480cc9670cdbb",
+      "data": {
+        "key": "hsr:event:305",
+        "game": "hsr",
+        "kind": "event",
+        "source_id": 305,
+        "event_subtype": null,
+        "name": "巡星の礼",
+        "description": "",
+        "start": 1797908400,
+        "end": 1801364399,
+        "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/86/Event_Gift_of_Odyssey_2023-06-07.png/revision/latest?cb=20240608125724",
+        "url": "https://gamewith.jp/houkaistarrail/article/show/396226",
+        "version": null,
+        "type_name": "ActivityTypeSign",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "星軌専用チケット ×10、イアス ×0",
+        "signature": "c3aae6678028d18ae174ff2ad2aa8e57eebf7ac74124d2d3eec480cc9670cdbb"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:event:306": {
+      "signature": "485567dd9e841a387f905d01a9ac91f28473c7fdb767b4cf3cef7a9435d67b1f",
+      "data": {
+        "key": "hsr:event:306",
+        "game": "hsr",
+        "kind": "event",
+        "source_id": 306,
+        "event_subtype": null,
+        "name": "二相楽園夢遊記",
+        "description": "のんびり楽しむ予定だったバカンスは、思いがけない危機へと急転直下。異郷の旅人と「ンナンナ」と鳴くその仲間は、初が楽園を飲み込むてんやわんやのステージに迷い込んでしまった。今まさに、越境のアンサンブルが奏でられようとしている……",
+        "start": 1797822000,
+        "end": 1801425599,
+        "image_url": null,
+        "url": "https://gamewith.jp/houkaistarrail/article/show/396226",
+        "version": null,
+        "type_name": "ActivityTypeOther",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "自塑樹脂 ×1、運命の足跡 ×2、星玉 ×1360、サメっ気全開 ×0、漫遊指南 ×0、精製エーテル ×0、遺失晶塊 ×0、無生の刃切 ×0、信用ポイント ×0",
+        "signature": "485567dd9e841a387f905d01a9ac91f28473c7fdb767b4cf3cef7a9435d67b1f"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:event:304": {
+      "signature": "a3760e5089c0eafb5bd2bfd54780a94c8134bd2b72e4fbcdce57f1d005137132",
+      "data": {
+        "key": "hsr:event:304",
+        "game": "hsr",
+        "kind": "event",
+        "source_id": 304,
+        "event_subtype": "double_reward",
+        "name": "次元界分裂",
+        "description": "イベント期間中、「模擬宇宙」または「階差宇宙」をクリアした際に獲得できる次元界オーナメントが2倍になります。",
+        "start": 1799031600,
+        "end": 1800241199,
+        "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Event_Planar_Fissure.png/revision/latest?cb=20260726044453",
+        "url": "https://gamewith.jp/houkaistarrail/article/show/396226",
+        "version": null,
+        "type_name": "ActivityTypeDouble",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "c0869f61be4086384c34de44a800d84320dc376ecf23ad3850a918b429c2dd9d"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": true,
+        "3h": true,
+        "ended": true
+      }
+    },
+    "hsr:event:303": {
+      "signature": "77bc4022ec3345c098cc90442af31b4ed18c32060a8ef076c29af52d81fa873a",
+      "data": {
+        "key": "hsr:event:303",
+        "game": "hsr",
+        "kind": "event",
+        "source_id": 303,
+        "event_subtype": null,
+        "name": "収容はサイコロから",
+        "description": "異容所からいくつもの物品が姿を消した。犯人は、なんの変哲もない段ボール箱！？自慢のサイコロさばきで、収容依頼を達成しよう！",
+        "start": 1799838000,
+        "end": 1801425599,
+        "image_url": null,
+        "url": "https://gamewith.jp/houkaistarrail/article/show/396226",
+        "version": null,
+        "type_name": "ActivityTypeOther",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "運命の足跡 ×1、星玉 ×500、漫遊指南 ×0、精製エーテル ×0、遺失晶塊 ×0、無生の刃切 ×0、信用ポイント ×0",
+        "signature": "77bc4022ec3345c098cc90442af31b4ed18c32060a8ef076c29af52d81fa873a"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:event:307": {
+      "signature": "556a7692765d6f6ee784def563320156d451159ecc7a24ac0c67eacd11b10211",
+      "data": {
+        "key": "hsr:event:307",
+        "game": "hsr",
+        "kind": "event",
+        "source_id": 307,
+        "event_subtype": null,
+        "name": "旅の支度",
+        "description": "新たな世界への扉が開き始めています…期間中に指定のステージに挑戦すると、Ver.5.0の一部遺物とキャラクター育成素材を事前に入手し、この先の冒険に備えることができます。",
+        "start": 1800448200,
+        "end": 1801425599,
+        "image_url": null,
+        "url": "https://gamewith.jp/houkaistarrail/article/show/396226",
+        "version": null,
+        "type_name": "ActivityTypeOther",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "",
+        "signature": "556a7692765d6f6ee784def563320156d451159ecc7a24ac0c67eacd11b10211"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:challenge:12": {
+      "signature": "19631535de99919730a3cb1500793a9b75b823d36aec105bd54bf54764c4da24",
+      "data": {
+        "key": "hsr:challenge:12",
+        "game": "hsr",
+        "kind": "challenge",
+        "source_id": 12,
+        "event_subtype": null,
+        "name": "喜笑と悲泣",
+        "description": "",
+        "start": 1797980400,
+        "end": 1801432800,
+        "image_url": null,
+        "url": null,
+        "version": null,
+        "type_name": "ChallengeTypePeak",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "孤星明塵 ×1200、干渉暗号キー ×1、自塑樹脂 ×3",
+        "signature": "19631535de99919730a3cb1500793a9b75b823d36aec105bd54bf54764c4da24"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:challenge:3023": {
+      "signature": "5e94b445d483118279d2cd61005366eb7964433957d574c56f96ca5173ec7d92",
+      "data": {
+        "key": "hsr:challenge:3023",
+        "game": "hsr",
+        "kind": "challenge",
+        "source_id": 3023,
+        "event_subtype": null,
+        "name": "兵鋒仙客",
+        "description": "",
+        "start": 1798426800,
+        "end": 1802055600,
+        "image_url": null,
+        "url": null,
+        "version": null,
+        "type_name": "ChallengeTypeBoss",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "星玉 ×900、璧羽 ×600、漫遊指南 ×24、精製エーテル ×12、遺失晶塊 ×24、流光の残照 ×96、信用ポイント ×360000",
+        "signature": "5e94b445d483118279d2cd61005366eb7964433957d574c56f96ca5173ec7d92"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:challenge:2029": {
+      "signature": "ec930c5f41d3c60562c27e68fe117e3a7019ae0b8d07f2b4bc6e9615b77ff47e",
+      "data": {
+        "key": "hsr:challenge:2029",
+        "game": "hsr",
+        "kind": "challenge",
+        "source_id": 2029,
+        "event_subtype": null,
+        "name": "筆先より出ずる景色",
+        "description": "",
+        "start": 1799636400,
+        "end": 1803265200,
+        "image_url": null,
+        "url": null,
+        "version": null,
+        "type_name": "ChallengeTypeStory",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "星玉 ×900、璧羽 ×600、漫遊指南 ×24、精製エーテル ×12、遺失晶塊 ×24、流光の残照 ×96、信用ポイント ×360000",
+        "signature": "ec930c5f41d3c60562c27e68fe117e3a7019ae0b8d07f2b4bc6e9615b77ff47e"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
+    },
+    "hsr:challenge:1038": {
+      "signature": "e390a6d5c6e710be7c5b323de95c97dd2ce1dcd1569a806b0649ecb55ead9b0d",
+      "data": {
+        "key": "hsr:challenge:1038",
+        "game": "hsr",
+        "kind": "challenge",
+        "source_id": 1038,
+        "event_subtype": null,
+        "name": "往生蓮華",
+        "description": "",
+        "start": 1800846000,
+        "end": 1804474800,
+        "image_url": null,
+        "url": null,
+        "version": null,
+        "type_name": "ChallengeTypeChasm",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "星玉 ×900、璧羽 ×600、漫遊指南 ×24、精製エーテル ×12、遺失晶塊 ×24、流光の残照 ×96、信用ポイント ×360000",
+        "signature": "e390a6d5c6e710be7c5b323de95c97dd2ce1dcd1569a806b0649ecb55ead9b0d"
+      },
+      "notifications": {
+        "announced": true,
+        "started": false,
+        "24h": false,
+        "3h": false,
+        "ended": false
+      }
     }
   },
   "banner_messages": {
@@ -1580,7 +1845,7 @@
     },
     "hsr": {
       "id": "1571411287370633232",
-      "signature": "ad37ede39f027398efdb5e2b4f90a5713c0e6519e5ad2eba9498e00942075b35"
+      "signature": "fd61be2d1f9abbace2252bc05f457b90f9f663ce8dd3aab5824f899299f5ee4d"
     }
   },
   "news_seen": [
@@ -1662,7 +1927,9 @@
     "hsr:notices:beedef9af8eee170f055",
     "genshin:notices:dcde75f130050e914741",
     "hsr:notices:7b4897bf949bf2dea2a6",
-    "hsr:notices:859b1b41ed517f2ea609"
+    "hsr:notices:859b1b41ed517f2ea609",
+    "hsr:events:786657eab4744e11d915",
+    "hsr:events:616eb00cc4ca1e73f126"
   ],
   "news_initialized": {
     "genshin:events": true,
