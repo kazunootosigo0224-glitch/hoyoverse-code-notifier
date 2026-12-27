@@ -1342,7 +1342,7 @@
         "started": true,
         "24h": true,
         "3h": false,
-        "ended": false
+        "ended": true
       }
     },
     "genshin:event:473": {
