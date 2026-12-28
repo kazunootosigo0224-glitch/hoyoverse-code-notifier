@@ -45,7 +45,8 @@
     "genshin_ULBBS93Q1I7R",
     "hsr_STARRAILZZZERO",
     "hsr_5A5VAMGNBAV3",
-    "genshin_IVYY41SS212I"
+    "genshin_IVYY41SS212I",
+    "genshin_HAPPYNEWYEAR"
   ],
   "items": {
     "genshin:event:465": {
@@ -657,7 +658,7 @@
         "started": true,
         "24h": true,
         "3h": true,
-        "ended": false
+        "ended": true
       }
     },
     "hsr:challenge:2028": {
@@ -1768,7 +1769,7 @@
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
