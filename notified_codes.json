@@ -1249,7 +1249,7 @@
       }
     },
     "genshin:event:474": {
-      "signature": "81fbda8a58c477cd9975f91a12e59fd89a63bc44cd31fc6b8157c1fa0b09e30e",
+      "signature": "ad2dbefbaf0f9537bab13cb72a438ffdb25a87603947b7cf6f7ac1da680ed3da",
       "data": {
         "key": "genshin:event:474",
         "game": "genshin",
@@ -1260,7 +1260,7 @@
         "description": "…「聖土化」の戦いも一段落し、誰もが安心してゆっくり休めると思っていたその時…一通の手紙が、再び日常の平穏を打ち破った！",
         "start": null,
         "end": null,
-        "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest?cb=20261204135518",
+        "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest?cb=20261229143412",
         "url": "https://gamewith.jp/genshin/article/show/232506",
         "version": null,
         "type_name": "ActTypeOther",
@@ -1271,7 +1271,7 @@
         "light_cones": "",
         "light_cones_image_url": null,
         "rewards": "",
-        "signature": "81fbda8a58c477cd9975f91a12e59fd89a63bc44cd31fc6b8157c1fa0b09e30e"
+        "signature": "ad2dbefbaf0f9537bab13cb72a438ffdb25a87603947b7cf6f7ac1da680ed3da"
       },
       "notifications": {
         "announced": true,
