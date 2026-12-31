@@ -1249,7 +1249,7 @@
       }
     },
     "genshin:event:474": {
-      "signature": "ad2dbefbaf0f9537bab13cb72a438ffdb25a87603947b7cf6f7ac1da680ed3da",
+      "signature": "eeee280ef8267f447d3dd164111c0d04e8f08e1a348b42f2f73507e71454bfcc",
       "data": {
         "key": "genshin:event:474",
         "game": "genshin",
@@ -1258,8 +1258,8 @@
         "event_subtype": null,
         "name": "風の歌と花の名",
         "description": "…「聖土化」の戦いも一段落し、誰もが安心してゆっくり休めると思っていたその時…一通の手紙が、再び日常の平穏を打ち破った！",
-        "start": null,
-        "end": null,
+        "start": 1798682400,
+        "end": 1800215999,
         "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest?cb=20261229143412",
         "url": "https://gamewith.jp/genshin/article/show/232506",
         "version": null,
@@ -1270,12 +1270,12 @@
         "weapons_image_url": null,
         "light_cones": "",
         "light_cones_image_url": null,
-        "rewards": "",
-        "signature": "ad2dbefbaf0f9537bab13cb72a438ffdb25a87603947b7cf6f7ac1da680ed3da"
+        "rewards": "知恵の冠 ×1、炎烈獅牙 ×1、沈積の結晶 ×4、大英雄の経験 ×0、炎願のアゲート·欠片 ×2、澄明なラピスラズリ·欠片 ×2、成長のエメラルド·欠片 ×2、最勝のアメシスト·欠片 ×2、自由のターコイズ·欠片 ×2、哀切なアイスクリスタル·欠片 ×2、堅牢なトパーズ·欠片 ×2、「自由」の導き ×8、「抗争」の導き ×8、「詩文」の導き ×8、「角逐」の導き ×7、「焚燼」の導き ×7、「紛争」の導き ×7、灼心を捧げる躊躇 ×11、狂乱の聖主の哀れ ×11、神秘なる煙の予感 ×11、仕上げ用魔鉱 ×0、祈聖のオイル ×0、モラ ×0、調度品 ×4",
+        "signature": "eeee280ef8267f447d3dd164111c0d04e8f08e1a348b42f2f73507e71454bfcc"
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
