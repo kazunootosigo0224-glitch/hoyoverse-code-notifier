@@ -1935,7 +1935,8 @@
     "hsr:notices:859b1b41ed517f2ea609",
     "hsr:events:786657eab4744e11d915",
     "hsr:events:616eb00cc4ca1e73f126",
-    "hsr:events:916e534af928001db392"
+    "hsr:events:916e534af928001db392",
+    "genshin:notices:1fdf3dd33709b54bed4c"
   ],
   "news_initialized": {
     "genshin:events": true,
