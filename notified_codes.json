@@ -951,39 +951,6 @@
         "ended": true
       }
     },
-    "genshin:challenge:75ede280a324a38d": {
-      "signature": "cfbcbe016fdc8d0fef7edbd1cf731375928120e28dccd28516d366d40814bdc7",
-      "data": {
-        "key": "genshin:challenge:75ede280a324a38d",
-        "game": "genshin",
-        "kind": "challenge",
-        "source_id": 0,
-        "event_subtype": null,
-        "name": "幻想シアター",
-        "description": "",
-        "start": 1796068800,
-        "end": 1798747199,
-        "image_url": null,
-        "url": null,
-        "version": null,
-        "type_name": "ActTypeRoleCombat",
-        "characters": "",
-        "characters_image_url": null,
-        "weapons": "",
-        "weapons_image_url": null,
-        "light_cones": "",
-        "light_cones_image_url": null,
-        "rewards": "祈聖のエリクシル ×2、おもちゃの勲章 ×3、刹那樹脂 ×1、祈聖のエキス ×26、モラ ×600000、「栄光」の導き ×6、「不屈」の導き ×6、「慈愛」の導き ×6、祈聖のオイル ×28、「栄光」の教え ×12、「不屈」の教え ×12、「慈愛」の教え ×12",
-        "signature": "cfbcbe016fdc8d0fef7edbd1cf731375928120e28dccd28516d366d40814bdc7"
-      },
-      "notifications": {
-        "announced": true,
-        "started": true,
-        "24h": true,
-        "3h": true,
-        "ended": false
-      }
-    },
     "hsr:banner:108": {
       "signature": "e780599fdeed83f58f36b6cb54b79790a7d5df998720744ffbb950afff6c3067",
       "data": {
@@ -1839,6 +1806,39 @@
         "started": false,
         "24h": false,
         "3h": false,
+        "ended": false
+      }
+    },
+    "genshin:challenge:ce11eede6c5a93ca": {
+      "signature": "cfbcbe016fdc8d0fef7edbd1cf731375928120e28dccd28516d366d40814bdc7",
+      "data": {
+        "key": "genshin:challenge:ce11eede6c5a93ca",
+        "game": "genshin",
+        "kind": "challenge",
+        "source_id": 0,
+        "event_subtype": null,
+        "name": "幻想シアター",
+        "description": "",
+        "start": 1798747200,
+        "end": 1801425599,
+        "image_url": null,
+        "url": null,
+        "version": null,
+        "type_name": "ActTypeRoleCombat",
+        "characters": "",
+        "characters_image_url": null,
+        "weapons": "",
+        "weapons_image_url": null,
+        "light_cones": "",
+        "light_cones_image_url": null,
+        "rewards": "祈聖のエリクシル ×2、おもちゃの勲章 ×3、刹那樹脂 ×1、祈聖のエキス ×26、モラ ×600000、「栄光」の導き ×6、「不屈」の導き ×6、「慈愛」の導き ×6、祈聖のオイル ×28、「栄光」の教え ×12、「不屈」の教え ×12、「慈愛」の教え ×12",
+        "signature": "09edf0fc0c82402a258fb108e401e3c7ce79cafe8932e7782f2e44de3721a1a2"
+      },
+      "notifications": {
+        "announced": true,
+        "started": true,
+        "24h": true,
+        "3h": true,
         "ended": false
       }
     }
