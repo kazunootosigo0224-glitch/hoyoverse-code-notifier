@@ -1348,7 +1348,7 @@
       }
     },
     "genshin:event:478": {
-      "signature": "7f6fde0da6ce9a4c81899ea0172af23038e4564a154a9d89d213e90d6d3e5663",
+      "signature": "ae6ce42a664bc1864327c918140b499b0e5a193ccf7e5df65c9a206fe0cb17e2",
       "data": {
         "key": "genshin:event:478",
         "game": "genshin",
@@ -1357,8 +1357,8 @@
         "event_subtype": null,
         "name": "熱闘モード：オートメーション対局",
         "description": "キャッツテールで定期的に開催されるユニークな対戦では、特殊な「熱闘モード」ルールが採用される。\\n今回のルールは下記となっている。\\nモード専用のキャラカードを選んでチームを編成し、強化しよう。キャラカードは自動で戦ってくれる。",
-        "start": null,
-        "end": null,
+        "start": 1798855200,
+        "end": 1800215999,
         "image_url": null,
         "url": "https://gamewith.jp/genshin/article/show/232506",
         "version": null,
@@ -1370,11 +1370,11 @@
         "light_cones": "",
         "light_cones_image_url": null,
         "rewards": "",
-        "signature": "7f6fde0da6ce9a4c81899ea0172af23038e4564a154a9d89d213e90d6d3e5663"
+        "signature": "ae6ce42a664bc1864327c918140b499b0e5a193ccf7e5df65c9a206fe0cb17e2"
       },
       "notifications": {
         "announced": true,
-        "started": false,
+        "started": true,
         "24h": false,
         "3h": false,
         "ended": false
